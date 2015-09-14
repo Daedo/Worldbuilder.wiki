@@ -1,0 +1,8 @@
+### Welcome Worldbuilder!
+
+Some time ago I have decidet to create an opensource tool to help with Woldbuilding.
+Most of the Data used in this tool stems from this [video](https://www.youtube.com/watch?v=hG1of0MroM8).
+
+You can download the current version [here.](https://github.com/Daedo/Worldbuilder/raw/HEAD/Worldbuilder/Versions/Worldbuilder%20Version%201.jar)
+
+I am also thinking about including things like planets and orbits into the tool. If you have any ideas to help or you if you have found a typo or a bug just message me on github, [reddit](https://www.reddit.com/user/Daedo42/) or via E-Mail (daedo@daedo-play.de).
